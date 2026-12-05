@@ -1,1 +1,1 @@
-{"manifest_version":1,"batch_date":"2026-10-11","chain_head_root":"3873d5488c2d112a9e543dc875f2b109b2bd505b87d0e749ee91ab37d2d59762","prev_chain_head_root":null,"chain_count":"1","row_count":"1","leaf_schema_version":1,"hash_alg":"sha-256"}
+{"manifest_version":1,"batch_date":"2026-10-11","chain_head_root":"3feeeb68b6441896f9485370cbda2b352a47771c408510c94cdd7b96303b12b8","prev_chain_head_root":"01918ce5e7a50acbc91b7ff8c91749fb3b5d86356013c891b606dd576c252945","chain_count":"353","row_count":"4885","leaf_schema_version":1,"hash_alg":"sha-256"}
